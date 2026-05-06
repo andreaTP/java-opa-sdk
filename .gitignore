@@ -58,3 +58,5 @@ nb-configuration.xml
 # OS files
 .DS_Store
 Thumbs.db
+
+.claude

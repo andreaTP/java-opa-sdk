@@ -1,0 +1,15 @@
+{
+  "grants": [
+    {"user": "alice", "action": "read", "resource": "doc1"},
+    {"user": "alice", "action": "write", "resource": "doc1"},
+    {"user": "bob", "action": "read", "resource": "doc1"},
+    {"user": "bob", "action": "read", "resource": "doc2"},
+    {"user": "charlie", "action": "read", "resource": "doc3"},
+    {"user": "charlie", "action": "write", "resource": "doc3"},
+    {"user": "dave", "action": "read", "resource": "doc1"},
+    {"user": "dave", "action": "read", "resource": "doc2"},
+    {"user": "dave", "action": "read", "resource": "doc3"},
+    {"user": "eve", "action": "admin", "resource": "doc1"}
+  ],
+  "blacklist": ["mallory", "trudy"]
+}

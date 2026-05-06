@@ -1,0 +1,37 @@
+{
+  "user_roles": {
+    "alice": ["admin"],
+    "bob": ["editor", "viewer"],
+    "charlie": ["viewer"],
+    "dave": ["editor"],
+    "eve": ["moderator", "viewer"],
+    "frank": ["viewer"]
+  },
+  "role_permissions": {
+    "admin": [
+      {"action": "read", "resource": "reports"},
+      {"action": "write", "resource": "reports"},
+      {"action": "delete", "resource": "reports"},
+      {"action": "read", "resource": "users"},
+      {"action": "write", "resource": "users"},
+      {"action": "delete", "resource": "users"},
+      {"action": "read", "resource": "settings"},
+      {"action": "write", "resource": "settings"}
+    ],
+    "editor": [
+      {"action": "read", "resource": "reports"},
+      {"action": "write", "resource": "reports"},
+      {"action": "read", "resource": "users"}
+    ],
+    "viewer": [
+      {"action": "read", "resource": "reports"},
+      {"action": "read", "resource": "users"}
+    ],
+    "moderator": [
+      {"action": "read", "resource": "reports"},
+      {"action": "read", "resource": "users"},
+      {"action": "write", "resource": "users"},
+      {"action": "delete", "resource": "users"}
+    ]
+  }
+}
